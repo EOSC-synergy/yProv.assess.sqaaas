@@ -2,7 +2,7 @@ config:
   credentials: []
   project_repos:
     github.com/EOSC-synergy/sqaaas-tooling:
-      branch: feature/pynblint_fix
+      branch: fix/updatego
       repo: https://github.com/EOSC-synergy/sqaaas-tooling
     github.com/HPCI-Lab/yProv:
       branch: main
@@ -15,68 +15,68 @@ sqa_criteria:
     repos:
       github.com/HPCI-Lab/yProv git:
         commands:
-        - /usr/bin/env sh .sqa/script.ready-bronze-ragdoll.sh
-        container: qc.acc_hasty-brown-tarsier
+        - /usr/bin/env sh .sqa/script.aquamarine_fair_penguin.sh
+        container: qc.acc_pansy_peaceful_dormouse
   QC.Doc:
     repos:
       github.com/HPCI-Lab/yProv find_doc_files.py:
         commands:
-        - /usr/bin/env sh .sqa/script.skimpy-khaki-frog.sh
-        container: qc.doc_baggy-coral-moth
+        - /usr/bin/env sh .sqa/script.currant_frugal_phoenix.sh
+        container: qc.doc_azure_shy_chameleon
       github.com/HPCI-Lab/yProv git:
         commands:
-        - /usr/bin/env sh .sqa/script.blurry-brown-pig.sh
-        container: qc.doc_tacky-sangria-discus
+        - /usr/bin/env sh .sqa/script.bone_practical_quail.sh
+        container: qc.doc_bluebell_gracious_ibis
       github.com/HPCI-Lab/yProv markdownlint:
         commands:
-        - /usr/bin/env sh .sqa/script.tacky-tangerine-gharial.sh
-        container: qc.doc_tasty-orchid-squid
+        - /usr/bin/env sh .sqa/script.coral_careful_panda.sh
+        container: qc.doc_prussian_protective_tortoise
   QC.Lic:
     repos:
       github.com/HPCI-Lab/yProv licensee:
         commands:
-        - /usr/bin/env sh .sqa/script.pasty-wheat-bat.sh
-        container: qc.lic_nerdy-cinnabar-moth
+        - /usr/bin/env sh .sqa/script.crimson_cautious_chipmunk.sh
+        container: qc.lic_snow_audacious_gerbil
   QC.Met:
     repos:
       github.com/HPCI-Lab/yProv cff-converter-python:
         commands:
-        - /usr/bin/env sh .sqa/script.sleepy-cream-weasel.sh
-        container: qc.met_whiny-charcoal-javanese
+        - /usr/bin/env sh .sqa/script.wine_inspired_kiwi.sh
+        container: qc.met_cherry_creative_panda
       github.com/HPCI-Lab/yProv validate_codemeta:
         commands:
-        - /usr/bin/env sh .sqa/script.tacky-emerald-slug.sh
-        container: qc.met_freaky-platinum-ostrich
+        - /usr/bin/env sh .sqa/script.flax_joyful_rhinoceros.sh
+        container: qc.met_mist_amused_warthog
   QC.Sec:
     repos:
       github.com/HPCI-Lab/yProv bandit:
         commands:
-        - /usr/bin/env sh .sqa/script.messy-copper-kakapo.sh
-        container: qc.sec_flaky-viridian-olm
+        - /usr/bin/env sh .sqa/script.marigold_outgoing_moose.sh
+        container: qc.sec_champagne_sad_catfish
   QC.Sty:
     repos:
       github.com/HPCI-Lab/yProv flake8:
         commands:
-        - /usr/bin/env sh .sqa/script.geeky-corn-chimpanzee.sh
-        container: qc.sty_surly-eggplant-kingfisher
+        - /usr/bin/env sh .sqa/script.butterscotch_humorous_walrus.sh
+        container: qc.sty_coral_stoic_rhinoceros
       github.com/HPCI-Lab/yProv hadolint:
         commands:
-        - /usr/bin/env sh .sqa/script.scaly-amethyst-zorse.sh
-        container: qc.sty_nerdy-periwinkle-boar
+        - /usr/bin/env sh .sqa/script.avocado_sincere_nymph.sh
+        container: qc.sty_cloud_sincere_marmoset
       github.com/HPCI-Lab/yProv jsonlint:
         commands:
-        - /usr/bin/env sh .sqa/script.leaky-goldenrod-insect.sh
-        container: qc.sty_skinny-myrtle-javanese
+        - /usr/bin/env sh .sqa/script.blush_adaptable_kraken.sh
+        container: qc.sty_orchid_logical_unicorn
   QC.Uni:
     repos:
       github.com/HPCI-Lab/yProv pytest:
         commands:
-        - /usr/bin/env sh .sqa/script.crappy-auburn-chipmunk.sh
-        container: qc.uni_sleazy-platinum-uakari
+        - /usr/bin/env sh .sqa/script.mulberry_driven_toucan.sh
+        container: qc.uni_gray_observant_lemur
   QC.Ver:
     repos:
       github.com/HPCI-Lab/yProv get_git_tags.py:
         commands:
-        - /usr/bin/env sh .sqa/script.snippy-yellow-armadillo.sh
-        container: qc.ver_sleazy-thistle-rabbit
+        - /usr/bin/env sh .sqa/script.mustard_apprehensive_cockatoo.sh
+        container: qc.ver_lapis_reckless_caribou
 timeout: 5400
